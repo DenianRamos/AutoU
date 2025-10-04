@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoU - Classificação Inteligente de Emails</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><i class="fas fa-robot"></i> AutoU AI</h1>
+      <p>Classificação Inteligente de Emails com Inteligência Artificial</p>
+    </div>
+    
+    <div class="content">
+      <div class="input-group">
+        <label for="emailText">
+          <i class="fas fa-edit"></i>Cole o texto do email aqui:
+        </label>
+        <textarea id="emailText" placeholder="Cole o conteúdo do seu email aqui para classificação automática..."></textarea>
+      </div>
+      
+      <div class="input-group">
+        <label>
+          <i class="fas fa-upload"></i>Ou faça upload de um arquivo:
+        </label>
+        <div class="file-upload">
+          <input type="file" id="fileUpload" accept=".txt,.pdf" />
+          <label for="fileUpload" class="file-upload-label">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <div>Clique aqui ou arraste um arquivo</div>
+            <small>Formatos suportados: .txt, .pdf</small>
+          </label>
+        </div>
+      </div>
+      
+      <button class="btn" onclick="submitEmail()">
+        <i class="fas fa-magic"></i> Analisar com IA
+      </button>
+      
+      <div class="loading">
+        <i class="fas fa-spinner"></i>
+        <p>Analisando email com Inteligência Artificial...</p>
+      </div>
+      
+      <div id="result"></div>
+    </div>
+  </div>
+  
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

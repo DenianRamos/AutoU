@@ -1,0 +1,17 @@
+Assunto: Problema com acesso ao sistema bancário
+
+Prezados,
+
+Estou enfrentando dificuldades para acessar minha conta no sistema online há 3 dias. Toda vez que tento fazer login, recebo uma mensagem de erro "Usuário temporariamente bloqueado".
+
+Preciso urgentemente verificar o saldo da minha conta e realizar algumas transferências importantes. Poderiam me ajudar a resolver esse problema o mais rápido possível?
+
+Meus dados:
+- CPF: 123.456.789-00
+- Agência: 1234
+- Conta: 56789-0
+
+Aguardo retorno.
+
+Atenciosamente,
+João Silva

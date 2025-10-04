@@ -1,7 +1,4 @@
-"""
-AutoU Email Classifier - Backend API
-Sistema de classificação inteligente de emails usando IA
-"""
+
 
 from fastapi import FastAPI, File, UploadFile, Form, HTTPException
 from fastapi.responses import HTMLResponse
@@ -14,6 +11,10 @@ from typing import Optional
 import logging
 import uvicorn
 import os
+from dotenv import load_dotenv
+
+# Carregar variáveis de ambiente
+load_dotenv()
 
 from backend.services.ai_service import AIService
 from backend.services.file_service import FileService
@@ -62,7 +63,6 @@ async def process_email(
     Processa um email e retorna a classificação e resposta sugerida
     """
     try:
-        # Determinar fonte do conteúdo
         if file:
             logger.info(f"Processando arquivo: {file.filename}")
             content = await file_service.extract_text_from_file(file)
